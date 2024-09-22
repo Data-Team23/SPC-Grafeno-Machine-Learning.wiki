@@ -1,7 +1,7 @@
 **Welcome to the SPC-Grafeno-Machine-Learning wiki!**
 
 
-<h2>Database Documentation  - Description of tables</h2>
+**Database Documentation  - Description of tables**
 
 ### Table: Participants
 
